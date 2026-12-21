@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Děkujeme, poptávka dorazila | MADAMI pro gastro</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#080605">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/ikony/ikona-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/ikony/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<main class="hero thanks">
+  <picture class="hero__photo"><source media="(max-width: 860px)" srcset="assets/hero/detail-mobil.webp"><img src="assets/hero/detail-siroka.webp" width="1700" height="1417" alt="Limonáda MADAMI lesní směs s malinami a ostružinami"></picture>
+  <div class="hero__top">
+    <img class="logo" src="assets/logo.svg" width="150" height="58" alt="MADAMI natural quality">
+    <a class="tel" href="tel:+420775210985"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l1.7 4.6-2.2 1.6a12 12 0 0 0 5.3 5.3l1.6-2.2L20 15v4a1.6 1.6 0 0 1-1.7 1.6A15.6 15.6 0 0 1 3.4 5.7 1.6 1.6 0 0 1 5 4z"/></svg><span>+420 775 210 985</span></a>
+  </div>
+  <div class="hero__text">
+    <h1>Děkujeme. Vaše poptávka dorazila.</h1>
+    <ol>
+      <li>Co nejdříve vám zavoláme a domluvíme termín, který se hodí vašemu provozu.</li>
+      <li>Přijedeme k vám se vzorky. Přizvěte i kolegy z baru.</li>
+      <li>Ochutnáte, projdeme ceny a rozhodnete se. Zdarma a nezávazně.</li>
+    </ol>
+    <a class="btn btn--line" href="https://eshop.madami.eu/ovoce-v-lahvi" target="_blank" rel="noopener">Prohlédnout všechny příchutě</a>
+  </div>
+</main>
+<script>
+/* Konverze se započítá jen po skutečném odeslání, ne při obnovení stránky. */
+(function () {
+  try {
+    var lead = sessionStorage.getItem("madami_lead");
+    if (!lead) return;
+    sessionStorage.removeItem("madami_lead");
+    (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: "generate_lead" }, JSON.parse(lead)));
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

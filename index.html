@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="cs" data-hero="ovoce">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MADAMI pro gastro | Domluvte si degustaci ve vašem podniku</title>
+<meta name="description" content="Prémiové ovocné limonády, čaje a punče pro kavárny, restaurace a hotely. Přijedeme za vámi a necháme vás ochutnat. Zdarma a nezávazně.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="MADAMI">
+<meta property="og:title" content="Skutečné ovoce. Výjimečná chuť.">
+<meta property="og:description" content="Prémiové limonády, čaje a punče pro kavárny, restaurace a hotely. Přijedeme k vám a necháme vás ochutnat, zdarma.">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mandarinková limonáda MADAMI s nadpisem Skutečné ovoce. Výjimečná chuť.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- domena: vyplní příkaz  node nastav-domenu.mjs https://adresa-webu.cz -->
+<!-- /domena -->
+<meta name="theme-color" content="#080605">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/ikony/ikona-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/ikony/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/cormorant-garamond-r-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-r-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<a class="skip" href="#degustace">Přejít na poptávku degustace</a>
+
+<header class="hero" id="uvod">
+  <picture class="hero__photo">
+    <source id="heroMob" media="(max-width: 860px)" srcset="assets/hero/ovoce-mobil.webp">
+    <img id="heroImg" src="assets/hero/ovoce-siroka.webp" width="1700" height="1482" alt="Mandarinková limonáda MADAMI ve sklenici, kolem čerstvé mandarinky a led" fetchpriority="high">
+  </picture>
+  <div class="hero__top">
+    <img class="logo" src="assets/logo.svg" width="150" height="58" alt="MADAMI natural quality">
+    <a class="tel" href="tel:+420775210985" data-track="telefon_hlavicka"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l1.7 4.6-2.2 1.6a12 12 0 0 0 5.3 5.3l1.6-2.2L20 15v4a1.6 1.6 0 0 1-1.7 1.6A15.6 15.6 0 0 1 3.4 5.7 1.6 1.6 0 0 1 5 4z"/></svg><span>+420 775 210 985</span></a>
+  </div>
+  <div class="hero__text">
+    <p class="hero__for">Pro kavárny, restaurace a hotely</p>
+    <h1><span id="h1a">Skutečné ovoce.</span> <em id="h1b">Výjimečná chuť.</em></h1>
+    <p class="hero__sub" id="heroSub">Prémiové limonády, čaje a punče, kterými se váš lístek odliší od konkurence. Přijedeme k vám a necháme vás ochutnat.</p>
+    <div class="quick" role="group" aria-labelledby="quickH">
+      <p id="quickH">Kam máme degustaci přivézt?</p>
+      <div class="quick__opts">
+        <button type="button" data-typ="Kavárna">Kavárna</button>
+        <button type="button" data-typ="Restaurace">Restaurace</button>
+        <button type="button" data-typ="Hotel nebo penzion">Hotel</button>
+        <button type="button" data-typ="Bar">Bar</button>
+        <button type="button" data-typ="Jiný provoz">Jiný provoz</button>
+      </div>
+    </div>
+    <div class="hero__cta">
+      <a class="btn" href="#degustace" data-cta="hero">Domluvit degustaci</a>
+      <p>Zdarma. Objednat nic nemusíte.</p>
+    </div>
+  </div>
+</header>
+<script src="hero.js"></script>
+
+<main>
+<section class="venues" aria-labelledby="venuesH">
+  <div class="venues__text">
+    <h2 id="venuesH">MADAMI už mají na lístku</h2>
+    <p>Hotely, restaurace, kavárny i lázně v Česku a na Slovensku. Také Prague City Golf, Grand Hotel Bellevue nebo Castle Café na Bratislavském hradě.</p>
+  </div>
+  <ul class="logos">
+    <li><img class="mono" src="assets/loga/hilton.svg" width="354" height="270" alt="Hilton Prague Old Town" loading="lazy" style="--w:92px"></li>
+    <li><img src="assets/loga/kampa-park.webp" width="336" height="265" alt="Kampa Park" loading="lazy" style="--w:118px"></li>
+    <li><img class="mono" src="assets/loga/tancici-dum.avif" width="80" height="98" alt="Tančící dům" loading="lazy" style="--w:58px"></li>
+    <li><img src="assets/loga/jested.svg" width="1200" height="259" alt="Hotel Ještěd" loading="lazy" style="--w:190px"></li>
+    <li><img src="assets/loga/luhacovice.svg" width="260" height="60" alt="Lázně Luhačovice" loading="lazy" style="--w:172px"></li>
+    <li><img src="assets/loga/cafe-frei.webp" width="520" height="194" alt="Café Frei" loading="lazy" style="--w:150px"></li>
+    <li><img class="mono" src="assets/loga/hotel-bratislava.svg" width="228" height="70" alt="Hotel Bratislava" loading="lazy" style="--w:164px"></li>
+    <li><img src="assets/loga/aquacity.webp" width="300" height="150" alt="AquaCity Poprad" loading="lazy" style="--w:146px"></li>
+    <li><img class="mono" src="assets/loga/ondrasuv-dvur.svg" width="2155" height="743" alt="Hotel Ondrášův dvůr" loading="lazy" style="--w:152px"></li>
+    <li><img src="assets/loga/hotel-bankov.webp" width="520" height="78" alt="Hotel Bankov" loading="lazy" style="--w:178px"></li>
+    <li><img class="mono" src="assets/loga/sliac.svg" width="2889" height="1460" alt="Kúpele Sliač" loading="lazy" style="--w:112px"></li>
+    <li><img class="mono" src="assets/loga/libverda.svg" width="461" height="160" alt="Lázně Libverda" loading="lazy" style="--w:152px"></li>
+  </ul>
+</section>
+
+<section class="menu" id="listek" aria-labelledby="menuH">
+  <div class="menu__photo" aria-hidden="true">
+    <img id="menuA" class="is-on" src="assets/menu/mango-marakuja.webp" width="960" height="1200" alt="" loading="lazy">
+    <img id="menuB" width="960" height="1200" alt="">
+  </div>
+  <div class="menu__card">
+    <h2 id="menuH">Co chcete ochutnat?</h2>
+    <p class="menu__lead">Označte, co by sedlo na váš lístek. Výběr pošleme obchodnímu zástupci spolu s poptávkou.</p>
+    <div class="tabs" role="tablist" aria-label="Druhy nápojů">
+      <button role="tab" id="t-lim" aria-controls="p-lim" aria-selected="true">Limonády</button>
+      <button role="tab" id="t-caj" aria-controls="p-caj" aria-selected="false" tabindex="-1">Šťavnaté čaje</button>
+      <button role="tab" id="t-pun" aria-controls="p-pun" aria-selected="false" tabindex="-1">Punče</button>
+    </div>
+    <div id="panels"></div>
+    <div class="menu__foot">
+      <p id="pickInfo" aria-live="polite">Nevíte? Výběr nechte na nás.</p>
+      <a class="btn" href="#degustace" data-cta="listek" id="pickCta">Domluvit degustaci</a>
+    </div>
+  </div>
+</section>
+
+<section class="fruit" aria-labelledby="fruitH">
+  <div class="fruit__text">
+    <h2 id="fruitH">Na litr koncentrátu padne až 6,1 kg ovoce.</h2>
+    <p class="big">Hustý ovocný koncentrát, ne sirup. Dužinu a kusy ovoce vidí host rovnou ve sklenici.</p>
+    <dl>
+      <div><dt>Lisováno za studena</dt><dd>Aby ovoci zůstala přirozená chuť a vůně.</dd></div>
+      <div><dt>S minimem cukru</dt><dd>Vybrané příchutě jsou úplně bez přidaného cukru. Ovocný sirup ho má podle vyhlášky nejméně polovinu.</dd></div>
+      <div><dt>Vlastní vývoj i výroba</dt><dd>Česká firma z Dašic. A kombinace, kterými se odlišíte: třeba mango a yuzu nebo grep a bezinka.</dd></div>
+    </dl>
+    <div class="more"><a class="btn" href="#degustace" data-cta="ovoce">Domluvit degustaci</a><p>Rozdíl proti sirupu poznáte po prvním doušku.</p></div>
+  </div>
+  <img class="fruit__photo" src="assets/duzina.webp" width="1200" height="1440" loading="lazy" alt="Detail limonády mango a marakuja se zrníčky marakuji a dužinou">
+</section>
+
+<section class="bar" aria-labelledby="barH">
+  <div class="bar__video">
+    <video id="barVideo" muted loop playsinline preload="none" poster="assets/video/poster.webp" width="1280" height="720" aria-label="Barman připravuje limonádu MADAMI: led, ovocný koncentrát, soda. Číšník ji nese hostům ke stolu."></video>
+    <button id="barToggle" type="button" aria-label="Pozastavit video"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+  </div>
+  <div class="bar__text">
+    <h2 id="barH">Led, ovoce, soda. A míří ke stolu.</h2>
+    <p>Bez krájení, vypeckovávání a nepořádku na baru. Nápoj vypadá i chutná stejně, ať ho připravuje kdokoli ze směny.</p>
+    <p>Na sklenici 0,4 l stačí 40 ml koncentrátu, z litrové lahve jich připravíte 25. Otevřená vydrží v lednici až 60 dní.</p>
+    <p>Kolik vás porce vyjde a jakou marži na ní můžete mít, projdeme na degustaci nad konkrétními čísly.</p>
+    <div class="more"><a class="btn" href="#degustace" data-cta="priprava">Domluvit degustaci</a></div>
+  </div>
+</section>
+
+<section class="quote" aria-labelledby="quoteH">
+  <h2 id="quoteH" class="vh">Co říkají hosté a zákazníci</h2>
+  <figure>
+    <span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span>
+    <blockquote>„Miluji jejich limonády! Nic jiného si už v restauracích nedávám.“</blockquote>
+    <figcaption>Radka R., recenze na madami.eu</figcaption>
+  </figure>
+  <img src="assets/servis.webp" width="1100" height="1375" loading="lazy" alt="Obsluha kavárny podává sklenici ovocné limonády">
+</section>
+
+<section class="reviews" aria-label="Další recenze">
+  <ul id="revList">
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Opravdu výborné šťávy a koncentráty, vřele doporučuji. Chutnají opravdu jako čerstvě vymačkaná šťáva.“</blockquote><p>Jan<br><span>recenze na madami.eu</span></p></li>
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Nenapadá mě nic, co by mi chutnalo víc. Opravdu super chuť a kvalita!“</blockquote><p>Kateřina Skopalová<br><span>malina a limetka, ověřená recenze na e-shopu</span></p></li>
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Špičkové ovocné koncentráty na domácí limonádu stejně jako do jogurtu nebo tvarohu se semínky i bez nich.“</blockquote><p>Petr Prokop<br><span>recenze na madami.eu</span></p></li>
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Nejlepší punč, jaký jsme s manželkou (70 + 64 roků) kdy pili.“</blockquote><p>Jan Dočekal<br><span>recenze na madami.eu</span></p></li>
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Vynikající, lepší směs jsem ještě neměla!!“</blockquote><p>Hana Kadlecová<br><span>mango a marakuja, ověřená recenze na e-shopu</span></p></li>
+    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Kvalitní a velmi chutné výrobky!“</blockquote><p>Solná jeskyně Pod Parkem<br><span>recenze na madami.eu</span></p></li>
+  </ul>
+  <div class="revnav">
+    <p id="revCount" aria-live="polite">1 z 6</p>
+    <button type="button" id="revPrev" aria-label="Předchozí recenze" disabled><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+    <button type="button" id="revNext" aria-label="Další recenze"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+  </div>
+  <div class="more"><a class="btn" href="#degustace" data-cta="recenze">Domluvit degustaci</a><p>Udělejte si názor sami, i s kolegy od baru.</p></div>
+</section>
+
+<section class="ask" id="degustace" aria-labelledby="askH">
+  <div class="ask__how">
+    <h2 id="askH">Po jedné degustaci máte jasno.</h2>
+    <ol>
+      <li><strong>Zavoláme vám.</strong> Domluvíme termín, který se hodí vašemu provozu.</li>
+      <li><strong>Přivezeme vzorky.</strong> Ochutnáte vy i váš personál a uvidíte přípravu naživo.</li>
+      <li><strong>Projdeme čísla.</strong> Ceny, náklady na porci i podmínky spolupráce. Objednat nic nemusíte.</li>
+    </ol>
+    <figure class="ask__proof">
+      <blockquote>„Dneska jsem měla obchodního zástupce u mě v podniku, skvělá komunikace, příjemné.“</blockquote>
+      <figcaption>Januška Baštová, recenze na madami.eu</figcaption>
+    </figure>
+  </div>
+
+  <form id="form" class="form" novalidate>
+    <h3>Domluvte si degustaci zdarma</h3>
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="form__step" id="stepInfo" aria-live="polite">Krok 1 ze 3, zabere to minutu</p>
+
+    <div class="form__page" data-page="1">
+      <fieldset>
+        <legend tabindex="-1">Kde budete nápoje servírovat?</legend>
+        <div class="opts opts--big">
+          <label><input type="radio" name="typ_podniku" value="Kavárna"><span>Kavárna</span></label>
+          <label><input type="radio" name="typ_podniku" value="Restaurace"><span>Restaurace</span></label>
+          <label><input type="radio" name="typ_podniku" value="Hotel nebo penzion"><span>Hotel nebo penzion</span></label>
+          <label><input type="radio" name="typ_podniku" value="Bar"><span>Bar</span></label>
+          <label><input type="radio" name="typ_podniku" value="Wellness nebo lázně"><span>Wellness nebo lázně</span></label>
+          <label><input type="radio" name="typ_podniku" value="Jiný provoz"><span>Jiný provoz</span></label>
+        </div>
+        <p class="err" id="e-typ_podniku"></p>
+      </fieldset>
+      <button class="btn btn--wide" type="button" data-next="typ_podniku">Pokračovat</button>
+    </div>
+
+    <div class="form__page" data-page="2" hidden>
+      <fieldset>
+        <legend tabindex="-1">S kým budeme mluvit?</legend>
+        <div class="opts opts--big">
+          <label><input type="radio" name="role" value="Majitel"><span>Majitel, majitelka</span></label>
+          <label><input type="radio" name="role" value="Provozní"><span>Provozní</span></label>
+          <label><input type="radio" name="role" value="Barman nebo barista"><span>Barman, barista</span></label>
+          <label><input type="radio" name="role" value="Jiná"><span>Někdo jiný</span></label>
+        </div>
+        <p class="err" id="e-role"></p>
+      </fieldset>
+      <button class="btn btn--wide" type="button" data-next="role">Pokračovat</button>
+      <button class="back" type="button">Zpět</button>
+    </div>
+
+    <div class="form__page" data-page="3" hidden>
+      <p class="form__title" tabindex="-1">Kam přijedeme a komu máme zavolat?</p>
+      <p class="picks" id="picks" hidden></p>
+      <div class="grid2">
+        <div class="field"><div class="fl"><input id="f-podnik" name="podnik" type="text" autocomplete="organization" required placeholder="např. Kavárna Na Rohu" aria-describedby="e-podnik"><label for="f-podnik" id="l-podnik">Název podniku</label></div><p class="err" id="e-podnik"></p></div>
+        <div class="field"><div class="fl"><input id="f-mesto" name="mesto" type="text" autocomplete="address-level2" required placeholder="např. Pardubice" aria-describedby="e-mesto"><label for="f-mesto">Město</label></div><p class="err" id="e-mesto"></p></div>
+        <div class="field"><div class="fl"><input id="f-jmeno" name="jmeno" type="text" autocomplete="name" required placeholder="např. Jana Nováková" aria-describedby="e-jmeno"><label for="f-jmeno">Vaše jméno</label></div><p class="err" id="e-jmeno"></p></div>
+        <div class="field"><div class="fl"><input id="f-telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="např. 777 123 456" aria-describedby="h-telefon e-telefon"><label for="f-telefon">Telefon</label></div><p class="hint" id="h-telefon">Stačí 9 číslic, bez předvolby.</p><p class="err" id="e-telefon"></p></div>
+        <div class="field field--full"><div class="fl"><input id="f-email" name="email" type="email" autocomplete="email" placeholder="např. jana@kavarna.cz" aria-describedby="e-email"><label for="f-email">E-mail (nepovinný)</label></div><p class="err" id="e-email"></p></div>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Nevyplňujte <input name="web" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn--wide" type="submit" id="send">Domluvit degustaci zdarma</button>
+      <p class="form__next">Zavoláme vám a domluvíme termín, který se hodí vašemu provozu.</p>
+      <p class="form__fail" id="fail" role="alert" hidden></p>
+      <button class="back" type="button">Zpět</button>
+      <p class="form__fine"><a href="https://www.madami.eu/ochrana-osobnich-udaju/" target="_blank" rel="noopener">Jak pracujeme s osobními údaji</a></p>
+    </div>
+
+    <ul class="sure">
+      <li>Degustace je zdarma</li>
+      <li>Objednat nic nemusíte</li>
+      <li>Přijedeme až k vám</li>
+    </ul>
+    <p class="ask__call">Raději zavoláte? <a href="tel:+420775210985" data-track="telefon_formular">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
+  </form>
+</section>
+
+<section class="faq" aria-labelledby="faqH">
+  <div>
+    <h2 id="faqH">Ještě váháte?</h2>
+    <p class="faq__call">Zeptejte se nás rovnou na <a href="tel:+420775210985" data-track="telefon_faq">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
+  </div>
+  <div>
+    <details open><summary>Domácí limonády už děláme. Proč něco měnit?</summary><p>MADAMI není sirup, ale koncentrát plný ovoce a dužiny. Dostanete neotřelé kombinace, kterými se odlišíte od konkurence. Rozdíl poznáte sami, když při degustaci postavíte obě sklenice vedle sebe.</p></details>
+    <details><summary>Je degustace opravdu zdarma? A když nic neobjednáme?</summary><p>Ano, je zdarma a k objednávce vás nezavazuje. Obchodní zástupce přijede k vám, přiveze vzorky a ukáže možnosti spolupráce. Rozhodnete se podle vlastní zkušenosti.</p></details>
+    <details><summary>Nepřidělá to práci personálu?</summary><p>Naopak ubere. Odpadá krájení ovoce i výroba vlastních sirupů a nápoj je hotový během chvilky. Přípravu předvedeme celému vašemu týmu.</p></details>
+    <details><summary>Vyplatí se nám to?</summary><p>Za nápoj ze skutečného ovoce si hosté rádi připlatí. Při degustaci vám ukážeme konkrétní ceny, náklady na porci a možnosti marže, takže to posoudíte podle čísel.</p></details>
+    <details><summary>Jak dlouho vydrží otevřená lahev?</summary><p>V lednici při 4 až 8 °C až 60 dní. Bez chlazení ji spotřebujte do 30 dní od otevření.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="end__cta">
+    <h2>Nejlíp to poznáte ze sklenice.</h2>
+    <a class="btn" href="#degustace" data-cta="zaver">Domluvit degustaci</a>
+  </div>
+  <div class="end__info">
+    <img class="logo" src="assets/logo.svg" width="150" height="58" alt="MADAMI natural quality" loading="lazy">
+    <address>MADAMI s.r.o.<br>Křičenského 451, 533 03 Dašice<br>IČ 64824209, DIČ CZ64824209</address>
+    <p><a href="tel:+420775210985" data-track="telefon_paticka">+420 775 210 985</a><br><a href="mailto:madami@madami.eu">madami@madami.eu</a></p>
+    <p><a href="https://www.madami.eu/ochrana-osobnich-udaju/" target="_blank" rel="noopener">Ochrana osobních údajů</a><br>© 2026 MADAMI s.r.o.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <img class="logo" src="assets/logo.svg" width="150" height="58" alt="" aria-hidden="true">
+  <p>Degustace zdarma, přímo u vás v podniku</p>
+  <a class="btn" href="#degustace" data-cta="lista">Domluvit degustaci</a>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
