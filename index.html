@@ -28,7 +28,7 @@
 <script src="config.js"></script>
 </head>
 <body>
-<a class="skip" href="#degustace">Přejít na poptávku degustace</a>
+<a class="skip" href="#form">Přejít na poptávku degustace</a>
 
 <header class="hero" id="uvod">
   <picture class="hero__photo">
@@ -42,7 +42,7 @@
   <div class="hero__text">
     <p class="hero__for">Pro kavárny, restaurace a hotely</p>
     <h1><span id="h1a">Skutečné ovoce.</span> <em id="h1b">Výjimečná chuť.</em></h1>
-    <p class="hero__sub" id="heroSub">Prémiové limonády, čaje a punče, kterými se váš lístek odliší od konkurence. Přijedeme k vám a necháme vás ochutnat.</p>
+    <p class="hero__sub" id="heroSub">Limonády, čaje a punče, za které si hosté rádi připlatí. Přijedeme k vám a necháme vás ochutnat.</p>
     <div class="quick" role="group" aria-labelledby="quickH">
       <p id="quickH">Kam máme degustaci přivézt?</p>
       <div class="quick__opts">
@@ -54,7 +54,7 @@
       </div>
     </div>
     <div class="hero__cta">
-      <a class="btn" href="#degustace" data-cta="hero">Domluvit degustaci</a>
+      <a class="btn" href="#form" data-cta="hero">Domluvit degustaci</a>
       <p>Zdarma. Objednat nic nemusíte.</p>
     </div>
   </div>
@@ -65,7 +65,7 @@
 <section class="venues" aria-labelledby="venuesH">
   <div class="venues__text">
     <h2 id="venuesH">MADAMI už mají na lístku</h2>
-    <p>Hotely, restaurace, kavárny i lázně v Česku a na Slovensku. Také Prague City Golf, Grand Hotel Bellevue nebo Castle Café na Bratislavském hradě.</p>
+    <p>Hotely, restaurace, kavárny i lázně v Česku a na Slovensku.</p>
   </div>
   <ul class="logos">
     <li><img class="mono" src="assets/loga/hilton.svg" width="354" height="270" alt="Hilton Prague Old Town" loading="lazy" style="--w:92px"></li>
@@ -83,6 +83,33 @@
   </ul>
 </section>
 
+<section class="why" aria-labelledby="whyH">
+  <h2 id="whyH"><span>Spokojenější hosté.</span> <span>Více tržeb.</span> <span>Méně práce.</span></h2>
+  <ul>
+    <li>
+      <div class="why__img"><img src="assets/proc-hoste.webp" width="760" height="760" loading="lazy" alt="Tři ženy si v restauraci připíjejí limonádami MADAMI"><span class="why__ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 20.2S4 15.4 4 9.700A4.300 4.300 0 0 1 12 7.300a4.300 4.300 0 0 1 8 2.400c0 5.700-8 10.500-8 10.500z"/></svg></span></div>
+      <h3>Dejte hostům důvod se vracet</h3>
+      <p>Chuť skutečného ovoce, kterou si zapamatují.</p>
+    </li>
+    <li>
+      <div class="why__img"><img src="assets/proc-tac.webp" width="760" height="760" loading="lazy" alt="Číšník nese na tácu tři barevné limonády"><span class="why__ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M3.500 17l5.700-5.700 3.800 3.800L20.500 7.600"/><path d="M15 7.200h5.800V13"/></svg></span></div>
+      <h3>Vydělejte víc na nápojích</h3>
+      <p>Za výjimečný nápoj si hosté rádi připlatí.</p>
+    </li>
+    <li>
+      <div class="why__img"><img src="assets/proc-bar.webp" width="760" height="760" loading="lazy" alt="Barman nalévá ovocný koncentrát do sklenice s ledem"><span class="why__ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="13.600" r="7"/><path d="M12 13.600V9.800M9.800 3.400h4.400M12 3.400v3.200M17.700 7.600l1.300-1.300"/></svg></span></div>
+      <h3>Ušetřete práci na baru</h3>
+      <p>Bez krájení ovoce, hotovo během chvilky.</p>
+    </li>
+    <li>
+      <div class="why__img"><img src="assets/proc-lahev.webp" width="760" height="760" loading="lazy" alt="Lahev MADAMI mango a marakuja v rukou barmana"><span class="why__ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M5.800 8.500h12.400l-1.300 10.800a1.600 1.600 0 0 1-1.600 1.400H8.700a1.600 1.600 0 0 1-1.600-1.400z"/><path d="M6.400 13.200h11.200M12.700 8.500l1.500-5.200h3.600"/></svg></span></div>
+      <h3>Nejdřív ochutnejte</h3>
+      <p>Přijedeme k vám, zdarma a nezávazně.</p>
+    </li>
+  </ul>
+  <a class="btn" href="#form" data-cta="proc">Domluvit degustaci zdarma</a>
+</section>
+
 <section class="menu" id="listek" aria-labelledby="menuH">
   <div class="menu__photo" aria-hidden="true">
     <img id="menuA" class="is-on" src="assets/menu/mango-marakuja.webp" width="960" height="1200" alt="" loading="lazy">
@@ -90,7 +117,7 @@
   </div>
   <div class="menu__card">
     <h2 id="menuH">Co chcete ochutnat?</h2>
-    <p class="menu__lead">Označte, co by sedlo na váš lístek. Výběr pošleme obchodnímu zástupci spolu s poptávkou.</p>
+    <p class="menu__lead">Označte, co by sedlo na váš lístek. Výběr pošleme s poptávkou.</p>
     <div class="tabs" role="tablist" aria-label="Druhy nápojů">
       <button role="tab" id="t-lim" aria-controls="p-lim" aria-selected="true">Limonády</button>
       <button role="tab" id="t-caj" aria-controls="p-caj" aria-selected="false" tabindex="-1">Šťavnaté čaje</button>
@@ -99,7 +126,7 @@
     <div id="panels"></div>
     <div class="menu__foot">
       <p id="pickInfo" aria-live="polite">Nevíte? Výběr nechte na nás.</p>
-      <a class="btn" href="#degustace" data-cta="listek" id="pickCta">Domluvit degustaci</a>
+      <a class="btn" href="#form" data-cta="listek" id="pickCta">Domluvit degustaci</a>
     </div>
   </div>
 </section>
@@ -110,10 +137,10 @@
     <p class="big">Hustý ovocný koncentrát, ne sirup. Dužinu a kusy ovoce vidí host rovnou ve sklenici.</p>
     <dl>
       <div><dt>Lisováno za studena</dt><dd>Aby ovoci zůstala přirozená chuť a vůně.</dd></div>
-      <div><dt>S minimem cukru</dt><dd>Vybrané příchutě jsou úplně bez přidaného cukru. Ovocný sirup ho má podle vyhlášky nejméně polovinu.</dd></div>
-      <div><dt>Vlastní vývoj i výroba</dt><dd>Česká firma z Dašic. A kombinace, kterými se odlišíte: třeba mango a yuzu nebo grep a bezinka.</dd></div>
+      <div><dt>S minimem cukru</dt><dd>Vybrané příchutě jsou úplně bez přidaného cukru.</dd></div>
+      <div><dt>Vlastní vývoj i výroba</dt><dd>Česká firma z Dašic.</dd></div>
     </dl>
-    <div class="more"><a class="btn" href="#degustace" data-cta="ovoce">Domluvit degustaci</a><p>Rozdíl proti sirupu poznáte po prvním doušku.</p></div>
+    <div class="more"><a class="btn" href="#form" data-cta="ovoce">Domluvit degustaci</a><p>Rozdíl proti sirupu poznáte po prvním doušku.</p></div>
   </div>
   <img class="fruit__photo" src="assets/duzina.webp" width="1200" height="1440" loading="lazy" alt="Detail limonády mango a marakuja se zrníčky marakuji a dužinou">
 </section>
@@ -125,10 +152,9 @@
   </div>
   <div class="bar__text">
     <h2 id="barH">Led, ovoce, soda. A míří ke stolu.</h2>
-    <p>Bez krájení, vypeckovávání a nepořádku na baru. Nápoj vypadá i chutná stejně, ať ho připravuje kdokoli ze směny.</p>
-    <p>Na sklenici 0,4 l stačí 40 ml koncentrátu, z litrové lahve jich připravíte 25. Otevřená vydrží v lednici až 60 dní.</p>
-    <p>Kolik vás porce vyjde a jakou marži na ní můžete mít, projdeme na degustaci nad konkrétními čísly.</p>
-    <div class="more"><a class="btn" href="#degustace" data-cta="priprava">Domluvit degustaci</a></div>
+    <p>Chutná pokaždé stejně, ať ho připravuje kdokoli ze směny.</p>
+    <p>Z litrové lahve je 25 sklenic po 0,4 l. Kolik na nich můžete vydělat, projdeme na degustaci.</p>
+    <div class="more"><a class="btn" href="#form" data-cta="priprava">Domluvit degustaci</a></div>
   </div>
 </section>
 
@@ -144,28 +170,28 @@
 
 <section class="reviews" aria-label="Další recenze">
   <ul id="revList">
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Opravdu výborné šťávy a koncentráty, vřele doporučuji. Chutnají opravdu jako čerstvě vymačkaná šťáva.“</blockquote><p>Jan<br><span>recenze na madami.eu</span></p></li>
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Nenapadá mě nic, co by mi chutnalo víc. Opravdu super chuť a kvalita!“</blockquote><p>Kateřina Skopalová<br><span>malina a limetka, ověřená recenze na e-shopu</span></p></li>
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Špičkové ovocné koncentráty na domácí limonádu stejně jako do jogurtu nebo tvarohu se semínky i bez nich.“</blockquote><p>Petr Prokop<br><span>recenze na madami.eu</span></p></li>
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Nejlepší punč, jaký jsme s manželkou (70 + 64 roků) kdy pili.“</blockquote><p>Jan Dočekal<br><span>recenze na madami.eu</span></p></li>
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Vynikající, lepší směs jsem ještě neměla!!“</blockquote><p>Hana Kadlecová<br><span>mango a marakuja, ověřená recenze na e-shopu</span></p></li>
-    <li><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><blockquote>„Kvalitní a velmi chutné výrobky!“</blockquote><p>Solná jeskyně Pod Parkem<br><span>recenze na madami.eu</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Limonádu jsme ochutnali v cukrárně, moc chutnala, dostali jsme tip na MADAMI, objednala jsem více příchutí, všechny moc dobré.“</blockquote><p>ZH<br><span>limonáda malina a limetka</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Vzorek jsme vyzkoušeli a nyní už objednáváme jen velké balení.“</blockquote><p>Jana Musilová<br><span>limonáda malina a limetka</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Praktické balení, snadná příprava a fakt výborná chuť.“</blockquote><p>Marcela Šandová<br><span>punč navátá hruška</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Nenapadá mě nic, co by mi chutnalo víc. Opravdu super chuť a kvalita!“</blockquote><p>Kateřina Skopalová<br><span>limonáda malina a limetka</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Nejlepší punč ever - nic lepšího jsem nikdy nepila.“</blockquote><p>Dita Smetanová<br><span>punč navátá třešeň</span></p></li>
+    <li><div class="revtop"><span class="stars" role="img" aria-label="5 z 5 hvězd">★★★★★</span><span class="overeno"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.00 2.30Q15.24 -0.07 16.85 3.60Q20.84 3.16 20.40 7.15Q24.07 8.76 21.70 12.00Q24.07 15.24 20.40 16.85Q20.84 20.84 16.85 20.40Q15.24 24.07 12.00 21.70Q8.76 24.07 7.15 20.40Q3.16 20.84 3.60 16.85Q-0.07 15.24 2.30 12.00Q-0.07 8.76 3.60 7.15Q3.16 3.16 7.15 3.60Q8.76 -0.07 12.00 2.30z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.9 12.3l2.8 2.8 5.4-6"/></svg>Ověřená recenze</span></div><blockquote>„Vynikající, lepší směs jsem ještě neměla!!“</blockquote><p>Hana Kadlecová<br><span>limonáda mango a marakuja</span></p></li>
   </ul>
   <div class="revnav">
     <p id="revCount" aria-live="polite">1 z 6</p>
     <button type="button" id="revPrev" aria-label="Předchozí recenze" disabled><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
     <button type="button" id="revNext" aria-label="Další recenze"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
   </div>
-  <div class="more"><a class="btn" href="#degustace" data-cta="recenze">Domluvit degustaci</a><p>Udělejte si názor sami, i s kolegy od baru.</p></div>
+  <div class="more"><a class="btn" href="#form" data-cta="recenze">Domluvit degustaci</a><p>Recenze registrovaných zákazníků z eshop.madami.eu.</p></div>
 </section>
 
 <section class="ask" id="degustace" aria-labelledby="askH">
   <div class="ask__how">
     <h2 id="askH">Po jedné degustaci máte jasno.</h2>
     <ol>
-      <li><strong>Zavoláme vám.</strong> Domluvíme termín, který se hodí vašemu provozu.</li>
-      <li><strong>Přivezeme vzorky.</strong> Ochutnáte vy i váš personál a uvidíte přípravu naživo.</li>
-      <li><strong>Projdeme čísla.</strong> Ceny, náklady na porci i podmínky spolupráce. Objednat nic nemusíte.</li>
+      <li><strong>Zavoláme vám.</strong> Domluvíme termín podle vašeho provozu.</li>
+      <li><strong>Přivezeme vzorky.</strong> Ochutnáte i s personálem a uvidíte přípravu.</li>
+      <li><strong>Projdeme čísla.</strong> Náklady na porci i možný výdělek.</li>
     </ol>
     <figure class="ask__proof">
       <blockquote>„Dneska jsem měla obchodního zástupce u mě v podniku, skvělá komunikace, příjemné.“</blockquote>
@@ -221,7 +247,7 @@
       </div>
       <div class="hp" aria-hidden="true"><label>Nevyplňujte <input name="web" tabindex="-1" autocomplete="off"></label></div>
       <button class="btn btn--wide" type="submit" id="send">Domluvit degustaci zdarma</button>
-      <p class="form__next">Zavoláme vám a domluvíme termín, který se hodí vašemu provozu.</p>
+      <p class="form__next">Zavoláme vám a domluvíme termín.</p>
       <p class="form__fail" id="fail" role="alert" hidden></p>
       <button class="back" type="button">Zpět</button>
       <p class="form__fine"><a href="https://www.madami.eu/ochrana-osobnich-udaju/" target="_blank" rel="noopener">Jak pracujeme s osobními údaji</a></p>
@@ -232,20 +258,20 @@
       <li>Objednat nic nemusíte</li>
       <li>Přijedeme až k vám</li>
     </ul>
-    <p class="ask__call">Raději zavoláte? <a href="tel:+420775210985" data-track="telefon_formular">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
+    <p class="ask__call">Raději zavoláte? <a href="tel:+420775210985" data-track="telefon_formular">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
   </form>
 </section>
 
 <section class="faq" aria-labelledby="faqH">
   <div>
     <h2 id="faqH">Ještě váháte?</h2>
-    <p class="faq__call">Zeptejte se nás rovnou na <a href="tel:+420775210985" data-track="telefon_faq">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
+    <p class="faq__call">Zeptejte se nás rovnou na <a href="tel:+420775210985" data-track="telefon_faq">+420 775 210 985</a><span class="sep">, </span><span class="hours">po až pá 7:00 až 15:30</span></p>
   </div>
   <div>
-    <details open><summary>Domácí limonády už děláme. Proč něco měnit?</summary><p>MADAMI není sirup, ale koncentrát plný ovoce a dužiny. Dostanete neotřelé kombinace, kterými se odlišíte od konkurence. Rozdíl poznáte sami, když při degustaci postavíte obě sklenice vedle sebe.</p></details>
-    <details><summary>Je degustace opravdu zdarma? A když nic neobjednáme?</summary><p>Ano, je zdarma a k objednávce vás nezavazuje. Obchodní zástupce přijede k vám, přiveze vzorky a ukáže možnosti spolupráce. Rozhodnete se podle vlastní zkušenosti.</p></details>
-    <details><summary>Nepřidělá to práci personálu?</summary><p>Naopak ubere. Odpadá krájení ovoce i výroba vlastních sirupů a nápoj je hotový během chvilky. Přípravu předvedeme celému vašemu týmu.</p></details>
-    <details><summary>Vyplatí se nám to?</summary><p>Za nápoj ze skutečného ovoce si hosté rádi připlatí. Při degustaci vám ukážeme konkrétní ceny, náklady na porci a možnosti marže, takže to posoudíte podle čísel.</p></details>
+    <details open><summary>Domácí limonády už děláme. Proč něco měnit?</summary><p>MADAMI je koncentrát plný ovoce a dužiny, ne sirup. Na degustaci postavte obě sklenice vedle sebe a uvidíte.</p></details>
+    <details><summary>Je degustace opravdu zdarma? A když nic neobjednáme?</summary><p>Ano, je zdarma a k ničemu vás nezavazuje. Rozhodnete se podle vlastní zkušenosti.</p></details>
+    <details><summary>Nepřidělá to práci personálu?</summary><p>Naopak ubere. Odpadá krájení ovoce i výroba vlastních sirupů. Přípravu předvedeme celému týmu.</p></details>
+    <details><summary>Vyplatí se nám to?</summary><p>Na degustaci vám ukážeme ceny, náklady na porci a možnou marži. Posoudíte to podle čísel.</p></details>
     <details><summary>Jak dlouho vydrží otevřená lahev?</summary><p>V lednici při 4 až 8 °C až 60 dní. Bez chlazení ji spotřebujte do 30 dní od otevření.</p></details>
   </div>
 </section>
@@ -254,7 +280,7 @@
 <footer class="end">
   <div class="end__cta">
     <h2>Nejlíp to poznáte ze sklenice.</h2>
-    <a class="btn" href="#degustace" data-cta="zaver">Domluvit degustaci</a>
+    <a class="btn" href="#form" data-cta="zaver">Domluvit degustaci</a>
   </div>
   <div class="end__info">
     <img class="logo" src="assets/logo.svg" width="150" height="58" alt="MADAMI natural quality" loading="lazy">
@@ -267,7 +293,7 @@
 <div class="dock" id="dock">
   <img class="logo" src="assets/logo.svg" width="150" height="58" alt="" aria-hidden="true">
   <p>Degustace zdarma, přímo u vás v podniku</p>
-  <a class="btn" href="#degustace" data-cta="lista">Domluvit degustaci</a>
+  <a class="btn" href="#form" data-cta="lista">Domluvit degustaci</a>
 </div>
 <script src="app.js" defer></script>
 </body>

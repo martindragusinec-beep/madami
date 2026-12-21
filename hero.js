@@ -3,11 +3,11 @@
 (function () {
   var V = {
     ovoce:   { a: "Skutečné ovoce.", b: "Výjimečná chuť.", s: "", alt: "Mandarinková limonáda MADAMI ve sklenici, kolem čerstvé mandarinky a led" },
-    podniky: { a: "Výjimečné podniky.", b: "Výjimečné chutě.", s: "Prémiové ovocné nápoje pro gastronomii, která si zakládá na kvalitě.", alt: "Limonáda MADAMI malina a limetka v broušené sklenici" },
-    detail:  { a: "Na každém detailu záleží.", b: "I na tom, co servírujete do sklenice.", s: "Pozvedněte svůj nápojový lístek ovocnými limonádami, čaji a punči MADAMI.", alt: "Limonáda MADAMI lesní směs s malinami a ostružinami", long: 1 },
-    zima:    { a: "Zimní chutě,", b: "na které se nezapomíná.", s: "Prémiové ovocné čaje a punče pro váš nápojový lístek.", alt: "Horký šťavnatý čaj MADAMI lesní směs ve skleněném hrnku", tab: "caj" },
-    vecery:  { a: "Zimní večery.", b: "Chuť, která zahřeje.", s: "Prémiové ovocné punče pro podniky, které si zakládají na kvalitě.", alt: "Střízlivý třešňový punč MADAMI ve skleněném hrnku", tab: "pun" },
-    punc:    { a: "Poctivý punč.", b: "Ze skutečného ovoce.", s: "Ovocné punče MADAMI pro zimní nápojový lístek.", alt: "Střízlivý hruškový punč MADAMI ve skleněném šálku", tab: "pun" }
+    podniky: { a: "Výjimečné podniky.", b: "Výjimečné chutě.", s: "Limonády, čaje a punče, za které si hosté rádi připlatí.", alt: "Limonáda MADAMI malina a limetka v broušené sklenici" },
+    detail:  { a: "Na každém detailu záleží.", b: "I na tom, co servírujete do sklenice.", s: "Limonády, čaje a punče, za které si hosté rádi připlatí.", alt: "Limonáda MADAMI lesní směs s malinami a ostružinami", long: 1 },
+    zima:    { a: "Zimní chutě,", b: "na které se nezapomíná.", s: "Ovocné čaje a punče, za které si hosté rádi připlatí.", alt: "Horký šťavnatý čaj MADAMI lesní směs ve skleněném hrnku", tab: "caj" },
+    vecery:  { a: "Zimní večery.", b: "Chuť, která zahřeje.", s: "Ovocné punče, za které si hosté rádi připlatí.", alt: "Střízlivý třešňový punč MADAMI ve skleněném hrnku", tab: "pun" },
+    punc:    { a: "Poctivý punč.", b: "Ze skutečného ovoce.", s: "Ovocné punče, za které si hosté rádi připlatí.", alt: "Střízlivý hruškový punč MADAMI ve skleněném šálku", tab: "pun" }
   };
   var key = new URLSearchParams(location.search).get("v");
   if (!Object.prototype.hasOwnProperty.call(V, key)) key = "ovoce";

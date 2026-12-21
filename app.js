@@ -50,8 +50,7 @@
   panels.addEventListener("focusin", function (e) { var l = e.target.closest("label"); if (l) show(l.dataset.img); });
   panels.addEventListener("change", function (e) {
     show(e.target.closest("label").dataset.img);
-    picked = $$("input:checked", panels).map(function (i) { return i.value; });
-    renderPicks();
+    syncPicks();
     track("degustace_prichut", { prichut: e.target.value, vybrano: e.target.checked });
   });
 
@@ -74,6 +73,10 @@
   });
   openTab($("#t-" + variant.tab));
 
+  function syncPicks() {
+    picked = $$("input:checked", panels).map(function (i) { return i.value; });
+    renderPicks();
+  }
   function renderPicks() {
     var n = picked.length, word = n === 1 ? "příchuť" : n < 5 ? "příchutě" : "příchutí";
     $("#pickInfo").textContent = n ? "Máte vybráno: " + n + " " + word + "." : "Nevíte? Výběr nechte na nás.";
@@ -105,22 +108,29 @@
     io.observe($("#form")); io.observe($(".quick"));
   }
 
-  /* Recenze na mobilu: posun prstem i tlačítky, počítadlo ukazuje, kolik jich zbývá */
+  /* Recenze: posun prstem i šipkami, počítadlo ukazuje, které karty jsou vidět */
   var rev = $("#revList"), cards = $$("li", rev), prev = $("#revPrev"), nextBtn = $("#revNext"), revAt = 0;
-  function revStep() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function revSize() {
+    var css = getComputedStyle(rev), step = cards[1].offsetLeft - cards[0].offsetLeft;
+    var room = rev.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) + parseFloat(css.columnGap);
+    return { step: step, seen: Math.max(1, Math.floor(room / step + 0.02)) };
+  }
   function revSync() {
-    var end = rev.scrollLeft + rev.clientWidth >= rev.scrollWidth - 2;
-    var i = end ? cards.length - 1 : Math.min(cards.length - 1, Math.round(rev.scrollLeft / revStep()));
-    prev.disabled = i === 0; nextBtn.disabled = i === cards.length - 1;
-    if (i !== revAt) { revAt = i; $("#revCount").textContent = (i + 1) + " z\u00a0" + cards.length; }
+    var s = revSize(), last = cards.length - s.seen, atEnd = rev.scrollLeft + rev.clientWidth >= rev.scrollWidth - 2;
+    revAt = atEnd ? last : Math.min(last, Math.round(rev.scrollLeft / s.step));
+    prev.disabled = revAt === 0; nextBtn.disabled = revAt === last;
+    var text = (s.seen > 1 ? (revAt + 1) + " až " + (revAt + s.seen) : revAt + 1) + " z\u00a0" + cards.length;
+    if ($("#revCount").textContent !== text) $("#revCount").textContent = text;
   }
   function revGo(d) {
-    var smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
-    rev.scrollTo({ left: revStep() * Math.max(0, Math.min(cards.length - 1, revAt + d)), behavior: smooth ? "smooth" : "auto" });
+    var s = revSize(), smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    rev.scrollTo({ left: s.step * Math.max(0, Math.min(cards.length - s.seen, revAt + d * s.seen)), behavior: smooth ? "smooth" : "auto" });
   }
   rev.addEventListener("scroll", revSync, { passive: true });
+  addEventListener("resize", revSync);
   prev.addEventListener("click", function () { revGo(-1); });
   nextBtn.addEventListener("click", function () { revGo(1); });
+  revSync();
 
   /* Poptávka */
   var form = $("#form"), pages = $$(".form__page", form), started = false;
@@ -243,6 +253,11 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); done(); })
       .catch(function () { failed("Poptávku se nepodařilo odeslat."); })
       .then(function () { clearTimeout(timer); });
+  });
+
+  /* Po návratu nebo obnovení stránky prohlížeč vrátí vyplněná pole. Srovnáme podle nich zbytek. */
+  addEventListener("pageshow", function () {
+    setTimeout(function () { syncPicks(); go(page, true); send.disabled = false; send.textContent = "Domluvit degustaci zdarma"; }, 0);
   });
 
   $$("[data-cta]").forEach(function (a) { a.addEventListener("click", function () { track("cta_klik", { umisteni: a.dataset.cta }); }); });
